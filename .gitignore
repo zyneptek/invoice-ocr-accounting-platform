@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+.env
+.env.*
+!.env.example
+
+# Alembic
+alembic/versions/*.pyc
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# ocr_eval: keep scripts/code + curated results & visuals, drop raw datasets
+ocr_eval/venv/
+ocr_eval/docs/
+ocr_eval/docs.zip
+ocr_eval/preprocessed/
+ocr_eval/runs/
+ocr_eval/ground_truth/
+ocr_eval/results/real/

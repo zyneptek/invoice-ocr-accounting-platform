@@ -1,0 +1,130 @@
+{
+  "model": "qwen_vl",
+  "total": 40,
+  "correct": 21,
+  "accuracy": 0.525,
+  "per_category": {
+    "gelir_belgesi": {
+      "total": 7,
+      "correct": 7,
+      "accuracy": 1.0
+    },
+    "gider_faturasi": {
+      "total": 20,
+      "correct": 14,
+      "accuracy": 0.7
+    },
+    "kira": {
+      "total": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "ekipman": {
+      "total": 5,
+      "correct": 0,
+      "accuracy": 0.0
+    },
+    "sozlesme": {
+      "total": 3,
+      "correct": 0,
+      "accuracy": 0.0
+    }
+  },
+  "errors": [
+    {
+      "doc_id": "fis9",
+      "gt": "gider_faturasi",
+      "pred": "gelir_belgesi"
+    },
+    {
+      "doc_id": "pdf1",
+      "gt": "gider_faturasi",
+      "pred": "gelir_belgesi"
+    },
+    {
+      "doc_id": "pdf10",
+      "gt": "gider_faturasi",
+      "pred": "gelir_belgesi"
+    },
+    {
+      "doc_id": "pdf5",
+      "gt": "gider_faturasi",
+      "pred": "gelir_belgesi"
+    },
+    {
+      "doc_id": "pdf7",
+      "gt": "gider_faturasi",
+      "pred": "gelir_belgesi"
+    },
+    {
+      "doc_id": "pdf8",
+      "gt": "gider_faturasi",
+      "pred": "gelir_belgesi"
+    },
+    {
+      "doc_id": "ekipman_01",
+      "gt": "ekipman",
+      "pred": "gider_faturasi"
+    },
+    {
+      "doc_id": "ekipman_02",
+      "gt": "ekipman",
+      "pred": "diger"
+    },
+    {
+      "doc_id": "ekipman_03",
+      "gt": "ekipman",
+      "pred": "gider_faturasi"
+    },
+    {
+      "doc_id": "ekipman_04",
+      "gt": "ekipman",
+      "pred": "gider_faturasi"
+    },
+    {
+      "doc_id": "ekipman_05",
+      "gt": "ekipman",
+      "pred": "gider_faturasi"
+    },
+    {
+      "doc_id": "kira_01",
+      "gt": "kira",
+      "pred": "gider_faturasi"
+    },
+    {
+      "doc_id": "kira_02",
+      "gt": "kira",
+      "pred": "gider_faturasi"
+    },
+    {
+      "doc_id": "kira_03",
+      "gt": "kira",
+      "pred": "gider_faturasi"
+    },
+    {
+      "doc_id": "kira_04",
+      "gt": "kira",
+      "pred": "gider_faturasi"
+    },
+    {
+      "doc_id": "kira_05",
+      "gt": "kira",
+      "pred": "gider_faturasi"
+    },
+    {
+      "doc_id": "sozlesme_01",
+      "gt": "sozlesme",
+      "pred": "gider_faturasi"
+    },
+    {
+      "doc_id": "sozlesme_02",
+      "gt": "sozlesme",
+      "pred": "gelir_belgesi"
+    },
+    {
+      "doc_id": "sozlesme_03",
+      "gt": "sozlesme",
+      "pred": "gider_faturasi"
+    }
+  ]
+}

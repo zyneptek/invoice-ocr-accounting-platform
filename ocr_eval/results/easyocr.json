@@ -1,0 +1,35 @@
+{
+  "model": "easyocr",
+  "doc_count": 40,
+  "errors": 0,
+  "overall_field_accuracy": 0.0,
+  "field_accuracy": {
+    "company_name": 0.0,
+    "doc_number": 0.0,
+    "doc_date": 0.0,
+    "net_amount": 0.0,
+    "vat_rate": 0.0,
+    "vat_amount": 0.0,
+    "stopaj_rate": 0.0,
+    "stopaj_amount": 0.0,
+    "total_amount": 0.0
+  },
+  "field_none_rate": {
+    "company_name": 0.0,
+    "doc_number": 0.0,
+    "doc_date": 0.0,
+    "net_amount": 0.0,
+    "vat_rate": 0.0,
+    "vat_amount": 0.0,
+    "stopaj_rate": 0.0,
+    "stopaj_amount": 0.0,
+    "total_amount": 0.0
+  },
+  "cer": {
+    "doc_number": null,
+    "company_name": null
+  },
+  "latency": null,
+  "confidence_vs_accuracy_corr": 0.0,
+  "avg_confidence": 0.0
+}

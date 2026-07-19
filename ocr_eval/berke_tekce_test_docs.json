@@ -1,0 +1,99 @@
+{
+  "user": {
+    "name": "Berke Tekçe",
+    "vkn": "1234567890",
+    "tc_no": "12345678901"
+  },
+  "test_documents": [
+    {
+      "id": 1,
+      "filename": "berke_001_clean",
+      "expected_risks": [],
+      "ocr_data": {
+        "company_name": "FATİFOOD A.Ş.",
+        "doc_number": "FAT2026000101",
+        "doc_date": "2026-05-01",
+        "net_amount": 1000.00,
+        "vat_rate": 0.20,
+        "vat_amount": 200.00,
+        "stopaj_rate": 0.20,
+        "stopaj_amount": 240.00,
+        "total_amount": 960.00,
+        "confidence": 0.95
+      },
+      "description": "✓ TEMIZ BELGE - tüm alanlar doğru, güven %95"
+    },
+    {
+      "id": 2,
+      "filename": "berke_002_low_confidence",
+      "expected_risks": ["low_confidence"],
+      "ocr_data": {
+        "company_name": "TECNODİJİTAL LLC",
+        "doc_number": "TEC2026000202",
+        "doc_date": "2026-05-05",
+        "net_amount": 2500.00,
+        "vat_rate": 0.18,
+        "vat_amount": 450.00,
+        "stopaj_rate": 0.20,
+        "stopaj_amount": 500.00,
+        "total_amount": 2450.00,
+        "confidence": 0.65
+      },
+      "description": "⚠ DÜŞÜK GÜVEN - OCR güveni %65 (<%70 threshold)"
+    },
+    {
+      "id": 3,
+      "filename": "berke_003_vat_mismatch",
+      "expected_risks": ["vat_mismatch"],
+      "ocr_data": {
+        "company_name": "YAZILIM ÇÖZÜMLER İNC.",
+        "doc_number": "YAZ2026000303",
+        "doc_date": "2026-05-10",
+        "net_amount": 5000.00,
+        "vat_rate": 0.18,
+        "vat_amount": 850.00,
+        "stopaj_rate": 0.20,
+        "stopaj_amount": 1000.00,
+        "total_amount": 4850.00,
+        "confidence": 0.92
+      },
+      "description": "⚠ KDV TUTARSIZLIĞI - beklenen: 900 TL, belgede: 850 TL"
+    },
+    {
+      "id": 4,
+      "filename": "berke_004_amount_anomaly",
+      "expected_risks": ["amount_anomaly"],
+      "ocr_data": {
+        "company_name": "MEGA PROJESİ DANIŞMANLIK",
+        "doc_number": "MEG2026000404",
+        "doc_date": "2026-05-15",
+        "net_amount": 500000.00,
+        "vat_rate": 0.20,
+        "vat_amount": 100000.00,
+        "stopaj_rate": 0.20,
+        "stopaj_amount": 100000.00,
+        "total_amount": 500000.00,
+        "confidence": 0.88
+      },
+      "description": "⚠ TUTAR ANOMALISI - ortalama 2600 TL, bu belge 500k TL (190x+ sapma)"
+    },
+    {
+      "id": 5,
+      "filename": "berke_005_old_document",
+      "expected_risks": ["old_document"],
+      "ocr_data": {
+        "company_name": "ESKİ PROJE KONTRATÖRÜ",
+        "doc_number": "ESK2024000505",
+        "doc_date": "2024-03-20",
+        "net_amount": 3000.00,
+        "vat_rate": 0.18,
+        "vat_amount": 540.00,
+        "stopaj_rate": 0.20,
+        "stopaj_amount": 600.00,
+        "total_amount": 2940.00,
+        "confidence": 0.91
+      },
+      "description": "⚠ ESKİ BELGE - 2024 Mart (2+ yıl öncesi, >730 gün eski)"
+    }
+  ]
+}
