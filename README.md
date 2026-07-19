@@ -148,3 +148,7 @@ The app runs at `http://localhost:5173`.
 Most of the supporting documentation is still in Turkish, since it started life as thesis material:
 
 [docs/prd.md](docs/prd.md) is the product requirements document. [docs/document-lifecycle.md](docs/document-lifecycle.md) walks through what happens to a document from upload to approval. [docs/accounting-notes.md](docs/accounting-notes.md) has the debit/credit reference notes used while building the accounting engine. [ocr_eval/parser_improvements.md](ocr_eval/parser_improvements.md) covers the OCR benchmark methodology and findings in detail. The full UML diagram set (class, ER, sequence, use case) is in [figures/diagrams/](figures/diagrams/).
+
+## License
+
+All rights reserved. This code is shared publicly for portfolio purposes only; see [LICENSE](LICENSE) for the terms.
